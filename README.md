@@ -54,6 +54,11 @@ A curated list of resources for graph databases and graph computing tools
 * [SPARQL](https://en.wikipedia.org/wiki/SPARQL)
 * [GSQL](https://docs.tigergraph.com/)
 
+## Tools
+
+* [Orbit for Gremlin](https://plugins.jetbrains.com/plugin/35383-orbit-for-gremlin) - Gremlin console for JetBrains IDEs for Gremlin Server, JanusGraph, Amazon Neptune and Azure Cosmos DB.
+* [Orbit for Neo4j](https://plugins.jetbrains.com/plugin/35308-orbit-for-neo4j) - Cypher console for JetBrains IDEs with completion from the database, graph and table results. Neo4j, AuraDB, Memgraph.
+
 ## Managed hosting services
 
 * [CosmosDB @ Microsoft](https://docs.microsoft.com/en-us/azure/cosmos-db/graph-introduction)
